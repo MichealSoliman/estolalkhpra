@@ -35,10 +35,14 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -92,7 +96,7 @@
 <header class="header">
     <div class="container">
         <a href="/" class="logo">
-            <img src="/images/logo/logo-main.png" alt="شعار أسطول الخبراء لخدمات التكييف" width="60" height="60">
+            <img src="/images/logo/logo-small.webp" alt="شعار أسطول الخبراء لخدمات التكييف" width="60" height="60">
             <div class="logo-text">
                 <strong class="logo-name">أسطول الخبراء</strong>
                 <span>لخدمات التكييف</span>
@@ -116,7 +120,7 @@
                 <li><a href="/services/installation/">تركيب مكيفات</a></li>
                 <li><a href="/services/washing/">غسيل مكيفات</a></li>
                 <li><a href="/services/cleaning/">تنظيف وتعقيم المكيفات</a></li>
-                <li><a href="/services/freon-refill/">شحن فريون</a></li>
+                <li><a href="/services/freon-refill/">تعبئة وشحن فريون</a></li>
                 <li><a href="/services/repair/">تصليح المكيفات</a></li>
                 <li><a href="/services/relocation/">نقل المكيفات</a></li>
                 <li><a href="/services/"><strong>كل الخدمات</strong></a></li>
@@ -163,7 +167,52 @@
             <div class="blog-page-grid">
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/maintenance.jpg" alt="المكيف لا يبرد: 9 أسباب وحلولها خطوة بخطوة" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="كم مرة ينظف التكييف سنويًا في الرياض؟" width="1184" height="864" loading="lazy">
+                        <span class="blog-category-tag">تنظيف</span>
+                    </div>
+                    <div class="blog-page-content">
+                        <div class="blog-page-meta">
+                            <span><i class="far fa-calendar"></i> 2026-11-26</span>
+                        </div>
+                        <h3><a href="/blog/how-often-clean-ac/">كم مرة ينظف التكييف سنويًا في الرياض؟</a></h3>
+                        <p>كم مرة يجب تنظيف المكيف في السنة؟ جدول واضح لتنظيف الفلاتر وغسيل المكيف السبليت والشباك والمركزي في أجواء الرياض المغبرة، وعلامات تقول إن مكيفك يحتاج ...</p>
+                        <a href="/blog/how-often-clean-ac/" class="service-link">اقرأ المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card-page reveal">
+                    <div class="blog-page-image">
+                        <img src="/images/services/installation.webp" alt="كيفية حساب التكييف المركزي: كم طن تحتاج الفيلا أو المبنى؟" width="1184" height="864" loading="lazy">
+                        <span class="blog-category-tag">مركزي</span>
+                    </div>
+                    <div class="blog-page-content">
+                        <div class="blog-page-meta">
+                            <span><i class="far fa-calendar"></i> 2026-11-26</span>
+                        </div>
+                        <h3><a href="/blog/central-ac-calculation/">كيفية حساب التكييف المركزي: كم طن تحتاج الفيلا أو المبنى؟</a></h3>
+                        <p>كيف تحسب قدرة التكييف المركزي بالطن للفيلا أو الشقة أو المبنى التجاري؟ طريقة تقريبية بالمساحة لأجواء الرياض، والعوامل التي تغير الحساب، وأخطاء شائعة ع...</p>
+                        <a href="/blog/central-ac-calculation/" class="service-link">اقرأ المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card-page reveal">
+                    <div class="blog-page-image">
+                        <img src="/images/services/installation.webp" alt="نصائح صيانة المكيفات بعد التركيب: ماذا تفعل أول 30 يومًا؟" width="1184" height="864" loading="lazy">
+                        <span class="blog-category-tag">تركيب</span>
+                    </div>
+                    <div class="blog-page-content">
+                        <div class="blog-page-meta">
+                            <span><i class="far fa-calendar"></i> 2026-11-26</span>
+                        </div>
+                        <h3><a href="/blog/after-installation-tips/">نصائح صيانة المكيفات بعد التركيب: ماذا تفعل أول 30 يومًا؟</a></h3>
+                        <p>ركّبت مكيفًا جديدًا؟ نصائح مهمة بعد التركيب: ما الذي تفحصه في أول يوم، وأفضل إعدادات التشغيل، ومتى تنظف الفلاتر، وعلامات تدل على خطأ في التركيب يجب إص...</p>
+                        <a href="/blog/after-installation-tips/" class="service-link">اقرأ المزيد <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card-page reveal">
+                    <div class="blog-page-image">
+                        <img src="/images/services/maintenance.webp" alt="المكيف لا يبرد: 9 أسباب وحلولها خطوة بخطوة" width="1184" height="864" loading="lazy">
                         <span class="blog-category-tag">أعطال</span>
                     </div>
                     <div class="blog-page-content">
@@ -178,7 +227,7 @@
 
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/cleaning.jpg" alt="المكيف يسرب ماء داخل الغرفة: الأسباب والحل" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="المكيف يسرب ماء داخل الغرفة: الأسباب والحل" width="1184" height="864" loading="lazy">
                         <span class="blog-category-tag">أعطال</span>
                     </div>
                     <div class="blog-page-content">
@@ -193,7 +242,7 @@
 
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/cleaning.jpg" alt="الفرق بين فريون R22 وR410A وR32 للمكيفات" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="الفرق بين فريون R22 وR410A وR32 للمكيفات" width="1184" height="864" loading="lazy">
                         <span class="blog-category-tag">فريون</span>
                     </div>
                     <div class="blog-page-content">
@@ -208,7 +257,7 @@
 
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/installation.jpg" alt="كم طن تكييف تحتاج غرفتك؟ دليل اختيار قدرة المكيف" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="كم طن تكييف تحتاج غرفتك؟ دليل اختيار قدرة المكيف" width="1184" height="864" loading="lazy">
                         <span class="blog-category-tag">دليل</span>
                     </div>
                     <div class="blog-page-content">
@@ -223,14 +272,14 @@
 
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/maintenance.jpg" alt="المكيف يفصل بعد دقائق من التشغيل: الأسباب والحل" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="السبلت يفصل كثير؟ أسباب انطفاء المكيف فجأة وحلولها" width="1184" height="864" loading="lazy">
                         <span class="blog-category-tag">أعطال</span>
                     </div>
                     <div class="blog-page-content">
                         <div class="blog-page-meta">
                             <span><i class="far fa-calendar"></i> 2026-11-26</span>
                         </div>
-                        <h3><a href="/blog/ac-trips-off/">المكيف يفصل بعد دقائق من التشغيل: الأسباب والحل</a></h3>
+                        <h3><a href="/blog/ac-trips-off/">السبلت يفصل كثير؟ أسباب انطفاء المكيف فجأة وحلولها</a></h3>
                         <p>لماذا يفصل المكيف بعد دقائق ثم يعود للعمل؟ أسباب فصل الكمبروسر المتكرر مثل ارتفاع الضغط والكباستر والحساس والكهرباء، ومتى يكون الأمر خطيرًا....</p>
                         <a href="/blog/ac-trips-off/" class="service-link">اقرأ المزيد <i class="fas fa-arrow-left"></i></a>
                     </div>
@@ -238,7 +287,7 @@
 
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/cleaning.jpg" alt="أهمية تنظيف المكيفات" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="أهمية تنظيف المكيفات" loading="lazy">
                         <span class="blog-category-tag">نصائح</span>
                     </div>
                     <div class="blog-page-content">
@@ -256,7 +305,7 @@
 
                 <article class="blog-card-page reveal delay-1">
                     <div class="blog-page-image">
-                        <img src="/images/services/maintenance.jpg" alt="علامات تلف المكيف" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="علامات تلف المكيف" loading="lazy">
                         <span class="blog-category-tag">إرشادات</span>
                     </div>
                     <div class="blog-page-content">
@@ -274,7 +323,7 @@
 
                 <article class="blog-card-page reveal delay-2">
                     <div class="blog-page-image">
-                        <img src="/images/services/installation.jpg" alt="اختيار المكيف المناسب" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="اختيار المكيف المناسب" loading="lazy">
                         <span class="blog-category-tag">دليل</span>
                     </div>
                     <div class="blog-page-content">
@@ -292,7 +341,7 @@
 
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/maintenance.jpg" alt="ترشيد استهلاك الكهرباء" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="ترشيد استهلاك الكهرباء" loading="lazy">
                         <span class="blog-category-tag">نصائح</span>
                     </div>
                     <div class="blog-page-content">
@@ -310,7 +359,7 @@
 
                 <article class="blog-card-page reveal delay-1">
                     <div class="blog-page-image">
-                        <img src="/images/services/cleaning.jpg" alt="غسيل المكيفات" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="غسيل المكيفات" loading="lazy">
                         <span class="blog-category-tag">صيانة</span>
                     </div>
                     <div class="blog-page-content">
@@ -328,7 +377,7 @@
 
                 <article class="blog-card-page reveal delay-2">
                     <div class="blog-page-image">
-                        <img src="/images/services/installation.jpg" alt="تركيب مكيف السبليت" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="تركيب مكيف السبليت" loading="lazy">
                         <span class="blog-category-tag">دليل</span>
                     </div>
                     <div class="blog-page-content">
@@ -346,7 +395,7 @@
 
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/maintenance.jpg" alt="مشاكل المكيف الشائعة" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="مشاكل المكيف الشائعة" loading="lazy">
                         <span class="blog-category-tag">إرشادات</span>
                     </div>
                     <div class="blog-page-content">
@@ -364,7 +413,7 @@
 
                 <article class="blog-card-page reveal delay-1">
                     <div class="blog-page-image">
-                        <img src="/images/services/cleaning.jpg" alt="تعقيم المكيف" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="تعقيم المكيف" loading="lazy">
                         <span class="blog-category-tag">نصائح</span>
                     </div>
                     <div class="blog-page-content">
@@ -382,7 +431,7 @@
 
                 <article class="blog-card-page reveal delay-2">
                     <div class="blog-page-image">
-                        <img src="/images/services/maintenance.jpg" alt="الصيانة الدورية" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="الصيانة الدورية" loading="lazy">
                         <span class="blog-category-tag">صيانة</span>
                     </div>
                     <div class="blog-page-content">
@@ -400,7 +449,7 @@
 
                 <article class="blog-card-page reveal">
                     <div class="blog-page-image">
-                        <img src="/images/services/installation.jpg" alt="أنواع المكيفات" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="أنواع المكيفات" loading="lazy">
                         <span class="blog-category-tag">دليل</span>
                     </div>
                     <div class="blog-page-content">
@@ -426,7 +475,7 @@
         <div class="footer-grid">
             <div class="footer-brand">
                 <a href="/" class="logo">
-                    <img src="/images/logo/logo-main.png" alt="شعار أسطول الخبراء" width="50" height="50">
+                    <img src="/images/logo/logo-small.webp" alt="شعار أسطول الخبراء" width="50" height="50">
                     <div class="logo-text">
                         <strong class="logo-name">أسطول الخبراء</strong>
                         <span>لخدمات التكييف</span>
@@ -447,7 +496,7 @@
                     <li><a href="/services/maintenance/"><i class="fas fa-chevron-left"></i> صيانة مكيفات بالرياض</a></li>
                     <li><a href="/services/install-and-dismantle/"><i class="fas fa-chevron-left"></i> فك وتركيب مكيفات</a></li>
                     <li><a href="/services/washing/"><i class="fas fa-chevron-left"></i> غسيل مكيفات</a></li>
-                    <li><a href="/services/freon-refill/"><i class="fas fa-chevron-left"></i> شحن فريون</a></li>
+                    <li><a href="/services/freon-refill/"><i class="fas fa-chevron-left"></i> تعبئة فريون</a></li>
                     <li><a href="/services/repair/"><i class="fas fa-chevron-left"></i> تصليح المكيفات</a></li>
                     <li><a href="/services/installation/"><i class="fas fa-chevron-left"></i> تركيب مكيفات</a></li>
                 </ul>

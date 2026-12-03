@@ -35,10 +35,14 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -93,7 +97,7 @@
 <header class="header">
     <div class="container">
         <a href="/" class="logo">
-            <img src="/images/logo/logo-main.png" alt="شعار أسطول الخبراء لخدمات التكييف" width="60" height="60">
+            <img src="/images/logo/logo-small.webp" alt="شعار أسطول الخبراء لخدمات التكييف" width="60" height="60">
             <div class="logo-text">
                 <strong class="logo-name">أسطول الخبراء</strong>
                 <span>لخدمات التكييف</span>
@@ -117,7 +121,7 @@
                 <li><a href="/services/installation/">تركيب مكيفات</a></li>
                 <li><a href="/services/washing/">غسيل مكيفات</a></li>
                 <li><a href="/services/cleaning/">تنظيف وتعقيم المكيفات</a></li>
-                <li><a href="/services/freon-refill/">شحن فريون</a></li>
+                <li><a href="/services/freon-refill/">تعبئة وشحن فريون</a></li>
                 <li><a href="/services/repair/">تصليح المكيفات</a></li>
                 <li><a href="/services/relocation/">نقل المكيفات</a></li>
                 <li><a href="/services/"><strong>كل الخدمات</strong></a></li>
@@ -161,7 +165,7 @@
             <div class="services-page-grid">
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="صيانة مكيفات بالرياض بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="صيانة مكيفات بالرياض بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/maintenance/">صيانة مكيفات بالرياض</a></h3>
@@ -172,7 +176,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="تصليح أعطال المكيفات بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="تصليح أعطال المكيفات بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/repair/">تصليح أعطال المكيفات</a></h3>
@@ -183,7 +187,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/cleaning.jpg" alt="شحن فريون بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="شحن فريون بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/freon-refill/">شحن فريون</a></h3>
@@ -194,7 +198,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="عقود صيانة المكيفات بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="عقود صيانة المكيفات بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/periodic-maintenance/">عقود صيانة المكيفات</a></h3>
@@ -208,7 +212,7 @@
             <div class="services-page-grid">
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/installation.jpg" alt="فك وتركيب مكيفات بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="فك وتركيب مكيفات بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/install-and-dismantle/">فك وتركيب مكيفات</a></h3>
@@ -219,7 +223,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/installation.jpg" alt="تركيب مكيفات جديدة بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="تركيب مكيفات جديدة بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/installation/">تركيب مكيفات جديدة</a></h3>
@@ -230,7 +234,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/installation.jpg" alt="نقل المكيفات بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="نقل المكيفات بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/relocation/">نقل المكيفات</a></h3>
@@ -241,7 +245,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/installation.jpg" alt="تمديد نحاس المكيفات بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="تمديد نحاس المكيفات بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/copper-pipe-extension/">تمديد نحاس المكيفات</a></h3>
@@ -252,7 +256,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/installation.jpg" alt="تركيب قواعد المكيفات بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/installation.webp" alt="تركيب قواعد المكيفات بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/bracket-installation/">تركيب قواعد المكيفات</a></h3>
@@ -266,7 +270,7 @@
             <div class="services-page-grid">
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/cleaning.jpg" alt="غسيل مكيفات بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="غسيل مكيفات بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/washing/">غسيل مكيفات</a></h3>
@@ -277,7 +281,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/cleaning.jpg" alt="تنظيف وتعقيم المكيفات بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="تنظيف وتعقيم المكيفات بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/cleaning/">تنظيف وتعقيم المكيفات</a></h3>
@@ -291,7 +295,7 @@
             <div class="services-page-grid">
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="صيانة مكيفات سبليت بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="صيانة مكيفات سبليت بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/split-maintenance/">صيانة مكيفات سبليت</a></h3>
@@ -302,7 +306,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="صيانة مكيفات شباك بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="صيانة مكيفات شباك بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/window-ac-maintenance/">صيانة مكيفات شباك</a></h3>
@@ -313,7 +317,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="صيانة مكيفات مركزية بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="صيانة مكيفات مركزية بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/central-maintenance/">صيانة مكيفات مركزية</a></h3>
@@ -324,7 +328,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="صيانة مكيفات دكت بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="صيانة مكيفات دكت بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/duct-maintenance/">صيانة مكيفات دكت</a></h3>
@@ -335,7 +339,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="صيانة مكيفات كاسيت بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="صيانة مكيفات كاسيت بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/cassette-maintenance/">صيانة مكيفات كاسيت</a></h3>
@@ -346,7 +350,7 @@
                 </div>
                 <div class="service-detail-card">
                     <div class="service-detail-image">
-                        <img src="/images/services/maintenance.jpg" alt="صيانة مكيفات دولابي بالرياض" width="1184" height="864" loading="lazy">
+                        <img src="/images/services/maintenance.webp" alt="صيانة مكيفات دولابي بالرياض" width="1184" height="864" loading="lazy">
                     </div>
                     <div class="service-detail-content">
                         <h3><a href="/services/floor-standing-ac/">صيانة مكيفات دولابي</a></h3>
@@ -374,7 +378,7 @@
         <div class="footer-grid">
             <div class="footer-brand">
                 <a href="/" class="logo">
-                    <img src="/images/logo/logo-main.png" alt="شعار أسطول الخبراء" width="50" height="50">
+                    <img src="/images/logo/logo-small.webp" alt="شعار أسطول الخبراء" width="50" height="50">
                     <div class="logo-text">
                         <strong class="logo-name">أسطول الخبراء</strong>
                         <span>لخدمات التكييف</span>
@@ -395,7 +399,7 @@
                     <li><a href="/services/maintenance/"><i class="fas fa-chevron-left"></i> صيانة مكيفات بالرياض</a></li>
                     <li><a href="/services/install-and-dismantle/"><i class="fas fa-chevron-left"></i> فك وتركيب مكيفات</a></li>
                     <li><a href="/services/washing/"><i class="fas fa-chevron-left"></i> غسيل مكيفات</a></li>
-                    <li><a href="/services/freon-refill/"><i class="fas fa-chevron-left"></i> شحن فريون</a></li>
+                    <li><a href="/services/freon-refill/"><i class="fas fa-chevron-left"></i> تعبئة فريون</a></li>
                     <li><a href="/services/repair/"><i class="fas fa-chevron-left"></i> تصليح المكيفات</a></li>
                     <li><a href="/services/installation/"><i class="fas fa-chevron-left"></i> تركيب مكيفات</a></li>
                 </ul>

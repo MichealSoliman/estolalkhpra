@@ -35,10 +35,14 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -120,7 +124,7 @@
 <header class="header">
     <div class="container">
         <a href="/" class="logo">
-            <img src="/images/logo/logo-main.png" alt="شعار أسطول الخبراء لخدمات التكييف" width="60" height="60">
+            <img src="/images/logo/logo-small.webp" alt="شعار أسطول الخبراء لخدمات التكييف" width="60" height="60">
             <div class="logo-text">
                 <strong class="logo-name">أسطول الخبراء</strong>
                 <span>لخدمات التكييف</span>
@@ -144,7 +148,7 @@
                 <li><a href="/services/installation/">تركيب مكيفات</a></li>
                 <li><a href="/services/washing/">غسيل مكيفات</a></li>
                 <li><a href="/services/cleaning/">تنظيف وتعقيم المكيفات</a></li>
-                <li><a href="/services/freon-refill/">شحن فريون</a></li>
+                <li><a href="/services/freon-refill/">تعبئة وشحن فريون</a></li>
                 <li><a href="/services/repair/">تصليح المكيفات</a></li>
                 <li><a href="/services/relocation/">نقل المكيفات</a></li>
                 <li><a href="/services/"><strong>كل الخدمات</strong></a></li>
@@ -185,7 +189,7 @@
             <div class="article-wrapper">
                 <div class="article-header">
                     <div class="article-image">
-                        <img src="/images/services/cleaning.jpg" alt="أهمية تعقيم المكيفات ودورها في صحتك وصحة عائلتك" loading="lazy">
+                        <img src="/images/services/cleaning.webp" alt="أهمية تعقيم المكيفات ودورها في صحتك وصحة عائلتك" loading="lazy">
                     </div>
                     <div class="article-meta">
                         <span class="article-meta-item"><i class="far fa-calendar"></i> يناير 2025</span>
@@ -232,7 +236,7 @@
                 </div>
 
                 <div class="article-author">
-                    <img src="/images/logo/logo-main.png" alt="فريق أسطول الخبراء">
+                    <img src="/images/logo/logo-small.webp" alt="فريق أسطول الخبراء">
                     <div>
                         <h4>فريق أسطول الخبراء</h4>
                         <p>فريق متخصص في خدمات التكييف والتبريد في الرياض. نقدم محتوى تعليمي مفيد لمساعدتك في الحفاظ على مكيفك.</p>
@@ -244,7 +248,7 @@
                     <div class="blog-grid">
                         <article class="blog-card">
                             <div class="blog-image">
-                                <img src="/images/services/cleaning.jpg" alt="مقال ذو صلة" loading="lazy">
+                                <img src="/images/services/cleaning.webp" alt="مقال ذو صلة" loading="lazy">
                             </div>
                             <div class="blog-content">
                                 <h3><a href="/blog/ac-damage-signs/">5 علامات تنذر بتلف المكيف</a></h3>
@@ -253,7 +257,7 @@
                         </article>
                         <article class="blog-card">
                             <div class="blog-image">
-                                <img src="/images/services/cleaning.jpg" alt="مقال ذو صلة" loading="lazy">
+                                <img src="/images/services/cleaning.webp" alt="مقال ذو صلة" loading="lazy">
                             </div>
                             <div class="blog-content">
                                 <h3><a href="/blog/save-energy-tips/">نصائح لتقليل استهلاك الكهرباء</a></h3>
@@ -273,7 +277,7 @@
         <div class="footer-grid">
             <div class="footer-brand">
                 <a href="/" class="logo">
-                    <img src="/images/logo/logo-main.png" alt="شعار أسطول الخبراء" width="50" height="50">
+                    <img src="/images/logo/logo-small.webp" alt="شعار أسطول الخبراء" width="50" height="50">
                     <div class="logo-text">
                         <strong class="logo-name">أسطول الخبراء</strong>
                         <span>لخدمات التكييف</span>
@@ -294,7 +298,7 @@
                     <li><a href="/services/maintenance/"><i class="fas fa-chevron-left"></i> صيانة مكيفات بالرياض</a></li>
                     <li><a href="/services/install-and-dismantle/"><i class="fas fa-chevron-left"></i> فك وتركيب مكيفات</a></li>
                     <li><a href="/services/washing/"><i class="fas fa-chevron-left"></i> غسيل مكيفات</a></li>
-                    <li><a href="/services/freon-refill/"><i class="fas fa-chevron-left"></i> شحن فريون</a></li>
+                    <li><a href="/services/freon-refill/"><i class="fas fa-chevron-left"></i> تعبئة فريون</a></li>
                     <li><a href="/services/repair/"><i class="fas fa-chevron-left"></i> تصليح المكيفات</a></li>
                     <li><a href="/services/installation/"><i class="fas fa-chevron-left"></i> تركيب مكيفات</a></li>
                 </ul>

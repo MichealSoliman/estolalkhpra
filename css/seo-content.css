@@ -235,3 +235,6 @@
         padding: 22px 18px;
     }
 }
+
+.area-card h3 a { color: inherit; text-decoration: none; }
+.area-card h3 a:hover { text-decoration: underline; }
