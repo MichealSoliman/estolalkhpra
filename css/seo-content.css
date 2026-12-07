@@ -238,3 +238,14 @@
 
 .area-card h3 a { color: inherit; text-decoration: none; }
 .area-card h3 a:hover { text-decoration: underline; }
+
+/* تعميق المقالات */
+.call-box { background: var(--light-bg); border-right: 4px solid var(--primary-color); border-radius: 12px; padding: 24px; margin: 32px 0; }
+.call-box h2 { margin-top: 0; }
+.call-box-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.article-faq { margin: 32px 0; }
+.article-faq-item { border-bottom: 1px solid var(--border-color); padding: 14px 0; }
+.article-faq-item h3 { font-size: 1.05rem; margin: 0 0 8px; }
+.article-faq-item p { margin: 0; }
+.article-content .info-box { background: #FFF8E1; border-right: 4px solid #F9A825; border-radius: 10px; padding: 16px 20px; margin: 24px 0; }
+.article-content .info-box p { margin: 0; }
