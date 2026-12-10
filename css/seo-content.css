@@ -249,3 +249,15 @@
 .article-faq-item p { margin: 0; }
 .article-content .info-box { background: #FFF8E1; border-right: 4px solid #F9A825; border-radius: 10px; padding: 16px 20px; margin: 24px 0; }
 .article-content .info-box p { margin: 0; }
+
+/* حاسبة طن المكيف */
+.ac-calc { background: var(--light-bg); border: 2px solid var(--primary-color); border-radius: 14px; padding: 24px; margin: 28px 0; }
+.ac-calc h2 { margin-top: 0; }
+.ac-calc-form { display: grid; gap: 14px; }
+.ac-calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ac-calc label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+.ac-calc input, .ac-calc select { font: inherit; padding: 10px 12px; border: 1px solid var(--border-color); border-radius: 8px; background: #fff; min-height: 44px; }
+.ac-calc-result { background: #fff; border-radius: 10px; padding: 16px; margin-top: 18px; }
+.ac-calc-result p { margin: 0 0 8px; }
+.ac-calc-answer { font-size: 1.2rem; color: var(--primary-color); }
+.ac-calc-note { font-size: 0.9rem; margin: 14px 0 0; }
