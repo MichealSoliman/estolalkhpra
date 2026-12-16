@@ -261,3 +261,8 @@
 .ac-calc-result p { margin: 0 0 8px; }
 .ac-calc-answer { font-size: 1.2rem; color: var(--primary-color); }
 .ac-calc-note { font-size: 0.9rem; margin: 14px 0 0; }
+
+/* الروابط داخل النص */
+.service-article p a:not(.btn), .service-article li a:not(.btn), .service-article td a,
+.article-content p a:not(.btn), .article-content li a:not(.btn), .article-content td a { color: var(--primary-color); text-decoration: underline; text-underline-offset: 4px; }
+.service-article .toc li a:not(.btn), .article-content .toc li a:not(.btn) { text-decoration: none; }
