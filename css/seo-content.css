@@ -266,3 +266,18 @@
 .service-article p a:not(.btn), .service-article li a:not(.btn), .service-article td a,
 .article-content p a:not(.btn), .article-content li a:not(.btn), .article-content td a { color: var(--primary-color); text-decoration: underline; text-underline-offset: 4px; }
 .service-article .toc li a:not(.btn), .article-content .toc li a:not(.btn) { text-decoration: none; }
+
+/* صندوق الإجابة المختصرة أعلى الصفحة */
+.quick-answer {
+    background: #E3F2FD;
+    border-right: 4px solid var(--primary-color);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin: 18px 0 22px;
+}
+.quick-answer p { margin: 0; }
+.quick-answer .quick-answer-title {
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 6px;
+}
