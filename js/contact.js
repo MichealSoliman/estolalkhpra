@@ -72,7 +72,7 @@ function validateForm(form) {
 }
 
 function sendViaWhatsApp(data) {
-    const phone = '+966547559437';
+    const phone = '966547559437';
     let message = '*طلب تواصل جديد من الموقع*\n\n';
 
     if (data.name) message += `*الاسم:* ${data.name}\n`;

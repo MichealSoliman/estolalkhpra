@@ -45,6 +45,7 @@ DirectoryIndex index.html
     # صفحات تم دمجها
     RewriteRule ^services/dismantling(/|\.html)?$ /services/install-and-dismantle/ [R=301,L,NC]
     RewriteRule ^services/(indoor|outdoor)-unit-cleaning(/|\.html)?$ /services/washing/ [R=301,L,NC]
+    RewriteRule ^services/relocation(/.*|\.html)?$ /services/install-and-dismantle/ [R=301,L,NC]
 
     # تحويل الروابط القديمة .html إلى الروابط النظيفة الجديدة
     RewriteRule ^(about|services|blog|gallery|faq|contact|privacy-policy|terms-and-conditions|sitemap)\.html$ /$1/ [R=301,L,NC]

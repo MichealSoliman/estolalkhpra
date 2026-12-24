@@ -15,7 +15,7 @@ function initWhatsAppButton() {
         btn.addEventListener('click', function(e) {
             e.preventDefault();
 
-            const phone = this.getAttribute('data-phone') || '+966547559437';
+            const phone = this.getAttribute('data-phone') || '966547559437';
             const message = this.getAttribute('data-message') || '';
 
             let whatsappUrl = `https://wa.me/${phone}`;
@@ -53,7 +53,7 @@ function initFloatButtons() {
 // إرسال رسالة واتساب مخصصة
 function sendWhatsAppMessage(options = {}) {
     const defaults = {
-        phone: '+966547559437',
+        phone: '966547559437',
         message: '',
         preFilled: true
     };
