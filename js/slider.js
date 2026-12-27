@@ -25,6 +25,7 @@ function initTestimonialsSlider() {
     const prevBtn = document.createElement('button');
     prevBtn.innerHTML = '<i class="fas fa-chevron-right"></i>';
     prevBtn.className = 'slider-btn prev';
+    prevBtn.setAttribute('aria-label', 'السابق');
     prevBtn.style.cssText = 'width:40px;height:40px;border-radius:50%;border:1px solid var(--border-color);background:var(--white);color:var(--primary-color);cursor:pointer;transition:all 0.3s;';
 
     const dotsContainer = document.createElement('div');
@@ -33,11 +34,13 @@ function initTestimonialsSlider() {
     const nextBtn = document.createElement('button');
     nextBtn.innerHTML = '<i class="fas fa-chevron-left"></i>';
     nextBtn.className = 'slider-btn next';
+    nextBtn.setAttribute('aria-label', 'التالي');
     nextBtn.style.cssText = 'width:40px;height:40px;border-radius:50%;border:1px solid var(--border-color);background:var(--white);color:var(--primary-color);cursor:pointer;transition:all 0.3s;';
 
     slides.forEach((_, index) => {
         const dot = document.createElement('button');
         dot.className = 'slider-dot' + (index === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'الشريحة ' + (index + 1));
         dot.style.cssText = 'width:10px;height:10px;border-radius:50%;border:none;background:var(--border-color);cursor:pointer;transition:all 0.3s;';
         dot.addEventListener('click', () => goToSlide(index));
         dotsContainer.appendChild(dot);

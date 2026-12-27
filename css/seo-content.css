@@ -281,3 +281,8 @@
     color: var(--primary-dark);
     margin-bottom: 6px;
 }
+
+/* صور الشغل الحقيقية */
+.work-photo { margin: 24px auto; text-align: center; }
+.work-photo img { width: 100%; height: auto; border-radius: var(--radius-md); box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.work-photo figcaption { font-size: .9rem; color: var(--text-muted); margin-top: 8px; }

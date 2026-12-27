@@ -33,16 +33,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/images/logo/logo-main.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+    <link rel="preload" href="/fonts/cairo/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Font Awesome -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="preload" href="/fonts/fa/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fa-subset.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/fa-subset.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -369,7 +365,7 @@
 <p>اطلب فنيًا إذا لاحظت أيًا من التالي:</p>
 <ul><li>غير متأكد من القدرة المناسبة لغرفة مكشوفة للشمس.</li><li>تريد تكييف مجلس أو صالة كبيرة.</li><li>مكيفك الحالي يعمل بلا توقف ولا يبرد.</li></ul>
 <p>نقدم خدمة <a href="/services/installation/">تركيب المكيفات بالرياض</a> في جميع الأحياء. <strong>المعاينة مجانية</strong> والأسعار تبدأ من 100 ريال.</p>
-<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/+966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
+<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
 </div>
 <div class="call-box"><h2>اقرأ أيضًا</h2><ul><li><a href="/blog/ac-electricity-calculator/">حاسبة استهلاك المكيف للكهرباء: كم يستهلك في الشهر؟</a></li></ul></div>
 <div class="article-faq"><h2>أسئلة شائعة</h2><div class="article-faq-item"><h3>كم طن مكيف تحتاج غرفة 4 × 4 في الرياض؟</h3><p>غالبًا 1.5 طن (18,000 وحدة)، وقد تحتاج 2 طن إذا كانت في الدور الأخير أو مكشوفة للشمس.</p></div><div class="article-faq-item"><h3>كم وحدة حرارية في الطن؟</h3><p>الطن يساوي تقريبًا 12,000 وحدة حرارية (BTU).</p></div><div class="article-faq-item"><h3>هل المكيف الأكبر أفضل؟</h3><p>لا. المكيف الأكبر من اللازم يطفي ويشتغل كثيرًا، ويترك رطوبة أعلى، ويتآكل أسرع.</p></div><div class="article-faq-item"><h3>هل تحددون القدرة المناسبة قبل التركيب؟</h3><p>نعم، المعاينة مجانية ونقترح القدرة ومكان الوحدات قبل الشراء أو التركيب.</p></div></div>
@@ -484,10 +480,10 @@
 </footer>
 <!-- أزرار عائمة -->
 <div class="float-buttons">
-    <a href="https://wa.me/+966547559437" class="float-btn whatsapp" data-label="واتساب" target="_blank" rel="noopener">
+    <a href="https://wa.me/966547559437" class="float-btn whatsapp" data-label="واتساب" aria-label="تواصل عبر واتساب" target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن">
+    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن" aria-label="اتصل الآن 0547559437">
         <i class="fas fa-phone"></i>
     </a>
 </div>

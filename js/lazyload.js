@@ -101,8 +101,3 @@ function preloadImages(imageUrls) {
     });
 }
 
-// تحميل الصور المهمة فوراً
-preloadImages([
-    'images/logo/logo-main.png',
-    'images/hero/hero-main.jpg'
-]);

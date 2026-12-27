@@ -33,16 +33,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/images/logo/logo-main.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+    <link rel="preload" href="/fonts/cairo/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Font Awesome -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="preload" href="/fonts/fa/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fa-subset.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/fa-subset.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -312,7 +308,7 @@
 <p>اطلب فنيًا إذا لاحظت أيًا من التالي:</p>
 <ul><li>غرفة لا تبرد في نظام مركزي أو دكت.</li><li>تخطط لتكييف فيلا جديدة.</li><li>تريد عقد صيانة لمبنى.</li></ul>
 <p>نقدم خدمة <a href="/services/central-maintenance/">صيانة التكييف المركزي بالرياض</a> في جميع الأحياء. <strong>المعاينة مجانية</strong> والأسعار تبدأ من 100 ريال.</p>
-<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/+966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
+<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
 </div>
 <div class="article-faq"><h2>أسئلة شائعة</h2><div class="article-faq-item"><h3>كم طن تكييف تحتاج فيلا 300 متر؟</h3><p>تقريبًا من 18 إلى 22 طنًا للمساحة المكيفة، والرقم الدقيق يعتمد على العزل والزجاج واتجاه الواجهات.</p></div><div class="article-faq-item"><h3>أيهما أفضل للفيلا: مركزي أم دكت؟</h3><p>غالبًا وحدات دكت منفصلة لكل دور أو جناح، لأنها أوفر وأسهل صيانة ولا يتوقف التكييف كله عند عطل وحدة.</p></div><div class="article-faq-item"><h3>لماذا غرفة واحدة لا تبرد في التكييف المركزي؟</h3><p>الأسباب الشائعة: تسريب أو انسداد في مجرى الهواء، أو ضعف التوزيع، أو فتحة راجع مغلقة.</p></div></div>
 
@@ -427,10 +423,10 @@
 </footer>
 <!-- أزرار عائمة -->
 <div class="float-buttons">
-    <a href="https://wa.me/+966547559437" class="float-btn whatsapp" data-label="واتساب" target="_blank" rel="noopener">
+    <a href="https://wa.me/966547559437" class="float-btn whatsapp" data-label="واتساب" aria-label="تواصل عبر واتساب" target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن">
+    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن" aria-label="اتصل الآن 0547559437">
         <i class="fas fa-phone"></i>
     </a>
 </div>

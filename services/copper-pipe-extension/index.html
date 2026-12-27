@@ -33,16 +33,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/images/logo/logo-main.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+    <link rel="preload" href="/fonts/cairo/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Font Awesome -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="preload" href="/fonts/fa/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fa-subset.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/fa-subset.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -275,7 +271,7 @@
                 </div>
 
                 <nav class="toc" aria-label="محتويات الصفحة">
-                    <h3><i class="fas fa-list"></i> محتويات الصفحة</h3>
+                    <p class="toc-title"><i class="fas fa-list"></i> محتويات الصفحة</p>
                     <ul>
                         <li><a href="#s1"><i class="fas fa-chevron-left"></i> متى تحتاج تمديد نحاس؟</a></li>
                         <li><a href="#s2"><i class="fas fa-chevron-left"></i> كيف نمدد النحاس بشكل صحيح؟</a></li>
@@ -311,6 +307,7 @@
                 <h2 id="s3">أطوال النحاس وتأثيرها على التبريد</h2>
                 <p>كل مكيف له طول أقصى مسموح للمواسير وفرق ارتفاع أقصى بين الوحدتين، وهي مكتوبة في دليل التركيب. كلما زاد الطول قلّت الكفاءة قليلًا واحتاج المكيف فريونًا إضافيًا. لذلك نختار دائمًا أقصر مسار ممكن ونتجنب الالتفافات الحادة التي تعيق مرور الفريون.</p>
 
+                <figure class="work-photo" style="max-width:303px"><img src="/images/work/copper-pipes-insulation-materials.webp" alt="لفات نحاس مكيفات وعزل وأسلاك قبل التمديد" width="303" height="328" loading="lazy" decoding="async"><figcaption>من شغلنا: نحاس وعزل وأسلاك جاهزة للتمديد.</figcaption></figure>
                 <h2 id="s5">مقاسات نحاس المكيف حسب القدرة</h2>
 <p>لكل مكيف ماسورتان: <strong>خط السائل</strong> وهو الأرفع، و<strong>خط الغاز (السكشن)</strong> وهو الأسمك ويجب عزله جيدًا. هذه المقاسات الشائعة في مكيفات السبليت، والمرجع النهائي دائمًا دليل تركيب الموديل:</p>
 <div class="table-wrap"><table class="price-table"><thead><tr><th>قدرة المكيف</th><th>خط السائل</th><th>خط الغاز</th></tr></thead><tbody><tr><td>9 – 12 ألف وحدة</td><td>1/4 إنش</td><td>3/8 إنش (وبعض موديلات 12 ألف: 1/2 إنش)</td></tr><tr><td>18 ألف وحدة</td><td>1/4 إنش</td><td>1/2 إنش</td></tr><tr><td>24 ألف وحدة</td><td>1/4 أو 3/8 إنش</td><td>5/8 إنش</td></tr><tr><td>30 – 36 ألف وحدة</td><td>3/8 إنش</td><td>5/8 أو 3/4 إنش</td></tr><tr><td>48 – 60 ألف وحدة</td><td>3/8 إنش</td><td>3/4 إنش</td></tr></tbody></table></div>
@@ -511,10 +508,10 @@
 </footer>
 <!-- أزرار عائمة -->
 <div class="float-buttons">
-    <a href="https://wa.me/+966547559437" class="float-btn whatsapp" data-label="واتساب" target="_blank" rel="noopener">
+    <a href="https://wa.me/966547559437" class="float-btn whatsapp" data-label="واتساب" aria-label="تواصل عبر واتساب" target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن">
+    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن" aria-label="اتصل الآن 0547559437">
         <i class="fas fa-phone"></i>
     </a>
 </div>

@@ -33,16 +33,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/images/logo/logo-main.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+    <link rel="preload" href="/fonts/cairo/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Font Awesome -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="preload" href="/fonts/fa/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fa-subset.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/fa-subset.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -323,7 +319,7 @@
 <p>اطلب فنيًا إذا لاحظت أيًا من التالي:</p>
 <ul><li>الهواء حار تمامًا والكمبروسر لا يعمل.</li><li>ثلج على المواسير.</li><li>المكيف جديد ولا يبرد.</li><li>المشكلة مستمرة بعد تنظيف الفلتر والوحدة الخارجية.</li></ul>
 <p>نقدم خدمة <a href="/services/repair/">تصليح المكيفات بالرياض</a> في جميع الأحياء. <strong>المعاينة مجانية</strong> والأسعار تبدأ من 100 ريال.</p>
-<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/+966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
+<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
 </div>
 <div class="call-box"><h2>اقرأ أيضًا</h2><ul><li><a href="/blog/ac-capacitor-signs/">علامات تلف كباستر المكيف</a></li><li><a href="/blog/compressor-failure-signs/">علامات تلف كمبروسر المكيف</a></li><li><a href="/blog/ac-freezing/">المكيف يتجمد: لماذا يتكون الثلج وكيف تحل المشكلة</a></li></ul></div>
 <div class="article-faq"><h2>أسئلة شائعة</h2><div class="article-faq-item"><h3>لماذا المكيف يطلع هواء حار؟</h3><p>غالبًا لأن الكمبروسر لا يعمل، وأشهر سبب لذلك تلف الكباستر، ثم نقص الفريون أو عطل كهربائي في الوحدة الخارجية.</p></div><div class="article-faq-item"><h3>لماذا المكيف يبرد بالليل ولا يبرد بالظهر؟</h3><p>لأن حرارة الظهيرة ترفع الضغط على الوحدة الخارجية، فيظهر أي ضعف موجود: اتساخ المكثف أو ضعف الكباستر أو نقص بسيط في الفريون.</p></div><div class="article-faq-item"><h3>كم الفرق الطبيعي بين الهواء الداخل والخارج من المكيف؟</h3><p>في الغالب بين 8 و12 درجة مئوية بعد ربع ساعة من التشغيل.</p></div><div class="article-faq-item"><h3>كم سعر فحص المكيف الذي لا يبرد؟</h3><p>المعاينة مجانية، والإصلاح يبدأ من 100 ريال حسب العطل.</p></div></div>
@@ -438,10 +434,10 @@
 </footer>
 <!-- أزرار عائمة -->
 <div class="float-buttons">
-    <a href="https://wa.me/+966547559437" class="float-btn whatsapp" data-label="واتساب" target="_blank" rel="noopener">
+    <a href="https://wa.me/966547559437" class="float-btn whatsapp" data-label="واتساب" aria-label="تواصل عبر واتساب" target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن">
+    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن" aria-label="اتصل الآن 0547559437">
         <i class="fas fa-phone"></i>
     </a>
 </div>

@@ -33,16 +33,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/images/logo/logo-main.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+    <link rel="preload" href="/fonts/cairo/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Font Awesome -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="preload" href="/fonts/fa/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fa-subset.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/fa-subset.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -301,7 +297,7 @@
 <p>اطلب فنيًا إذا لاحظت أيًا من التالي:</p>
 <ul><li>التسريب من سقف مكيف دكت أو كاسيت.</li><li>الماء يقترب من مقبس كهربائي.</li><li>التسريب مستمر بعد تسليك الخرطوم.</li><li>ثلج يتكون على الكويل.</li></ul>
 <p>نقدم خدمة <a href="/services/maintenance/">صيانة المكيفات بالرياض</a> في جميع الأحياء. <strong>المعاينة مجانية</strong> والأسعار تبدأ من 100 ريال.</p>
-<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/+966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
+<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
 </div>
 <div class="call-box"><h2>اقرأ أيضًا</h2><ul><li><a href="/blog/ac-freezing/">المكيف يتجمد: لماذا يتكون الثلج وكيف تحل المشكلة</a></li></ul></div>
 <div class="article-faq"><h2>أسئلة شائعة</h2><div class="article-faq-item"><h3>لماذا المكيف السبليت ينقط ماء داخل الغرفة؟</h3><p>غالبًا بسبب انسداد خرطوم الصرف أو الصينية بالغبار، أو ميل الوحدة الداخلية للجهة الخطأ.</p></div><div class="article-faq-item"><h3>هل يمكن تشغيل المكيف وهو يسرب ماء؟</h3><p>يُفضّل إيقافه، خاصة إذا كان الماء قريبًا من الكهرباء أو الأثاث، حتى يتم تسليك الصرف.</p></div><div class="article-faq-item"><h3>لماذا يسرب المكيف ماء بعد إطفائه؟</h3><p>لأن ثلجًا تكوّن على الكويل ثم ذاب، وهذا يدل غالبًا على نقص فريون أو فلتر مسدود.</p></div><div class="article-faq-item"><h3>كم سعر إصلاح تسريب ماء المكيف؟</h3><p>يبدأ من 100 ريال، والمعاينة مجانية.</p></div></div>
@@ -416,10 +412,10 @@
 </footer>
 <!-- أزرار عائمة -->
 <div class="float-buttons">
-    <a href="https://wa.me/+966547559437" class="float-btn whatsapp" data-label="واتساب" target="_blank" rel="noopener">
+    <a href="https://wa.me/966547559437" class="float-btn whatsapp" data-label="واتساب" aria-label="تواصل عبر واتساب" target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن">
+    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن" aria-label="اتصل الآن 0547559437">
         <i class="fas fa-phone"></i>
     </a>
 </div>

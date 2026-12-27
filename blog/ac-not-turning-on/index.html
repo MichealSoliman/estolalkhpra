@@ -33,16 +33,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/images/logo/logo-main.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+    <link rel="preload" href="/fonts/cairo/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Font Awesome -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="preload" href="/fonts/fa/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fa-subset.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/fa-subset.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -296,7 +292,7 @@
 <p>اطلب فنيًا إذا لاحظت أيًا من التالي:</p>
 <ul><li>القاطع يفصل فور رفعه.</li><li>المكيف لا يعمل بالريموت ولا بالزر اليدوي.</li><li>رائحة احتراق أو أثر سواد عند المقبس.</li><li>كود عطل يتكرر على الشاشة.</li></ul>
 <p>نقدم خدمة <a href="/services/repair/">تصليح مكيفات بالرياض</a> في جميع الأحياء. <strong>المعاينة مجانية</strong> والأسعار تبدأ من 100 ريال.</p>
-<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/+966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
+<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
 </div>
 <div class="article-faq"><h2>أسئلة شائعة</h2><div class="article-faq-item"><h3>لماذا المكيف ما يشتغل بالريموت؟</h3><p>غالبًا بطاريات الريموت أو الريموت نفسه. جرّب الزر اليدوي تحت الغطاء الأمامي: إذا اشتغل به فالمشكلة في الريموت أو مستقبل الإشارة، وإذا لم يشتغل فالمشكلة في المكيف.</p></div><div class="article-faq-item"><h3>كيف أشغل المكيف بدون ريموت؟</h3><p>أغلب مكيفات السبليت فيها زر صغير تحت الغطاء الأمامي للوحدة الداخلية، اسمه غالبًا Auto أو Emergency. اضغطه مرة ليشتغل المكيف في الوضع التلقائي.</p></div><div class="article-faq-item"><h3>لماذا المكيف ما يشتغل بعد انقطاع الكهرباء؟</h3><p>بعض المكيفات تحتاج تشغيلًا من الريموت بعد رجوع الكهرباء، وبعضها يؤخر الكمبروسر بضع دقائق. وإذا لم يعمل نهائيًا فقد يكون فيوز اللوحة احترق.</p></div><div class="article-faq-item"><h3>كم سعر إصلاح المكيف الذي لا يشتغل؟</h3><p>يعتمد على السبب، والأسعار تبدأ من 100 ريال، والمعاينة مجانية. نحدد العطل ونخبرك بالسعر قبل الإصلاح.</p></div></div>
 
@@ -410,10 +406,10 @@
 </footer>
 <!-- أزرار عائمة -->
 <div class="float-buttons">
-    <a href="https://wa.me/+966547559437" class="float-btn whatsapp" data-label="واتساب" target="_blank" rel="noopener">
+    <a href="https://wa.me/966547559437" class="float-btn whatsapp" data-label="واتساب" aria-label="تواصل عبر واتساب" target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن">
+    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن" aria-label="اتصل الآن 0547559437">
         <i class="fas fa-phone"></i>
     </a>
 </div>

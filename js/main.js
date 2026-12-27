@@ -27,7 +27,7 @@ function initHeader() {
         } else {
             header.classList.remove('scrolled');
         }
-    });
+    }, { passive: true });
 }
 
 // تأثيرات Scroll Reveal
@@ -60,7 +60,7 @@ function initBackToTop() {
         } else {
             backToTop.classList.remove('show');
         }
-    });
+    }, { passive: true });
 
     backToTop.addEventListener('click', function() {
         window.scrollTo({

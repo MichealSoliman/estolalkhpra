@@ -33,16 +33,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/images/logo/logo-main.png">
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"></noscript>
+    <link rel="preload" href="/fonts/cairo/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Font Awesome -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="preload" href="/fonts/fa/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/fa-subset.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/css/fa-subset.min.css"></noscript>
 
     <!-- CSS -->
     <link rel="stylesheet" href="/css/style.css">
@@ -352,7 +348,7 @@
 <p>اطلب فنيًا إذا لاحظت أيًا من التالي:</p>
 <ul><li>الفاتورة ارتفعت فجأة بدون تغيير في الاستخدام.</li><li>المكيف يعمل بلا توقف ولا يصل للحرارة المطلوبة.</li><li>الوحدة الخارجية متسخة أو ساخنة جدًا.</li></ul>
 <p>نقدم خدمة <a href="/services/split-maintenance/">صيانة مكيفات سبليت بالرياض</a> في جميع الأحياء. <strong>المعاينة مجانية</strong> والأسعار تبدأ من 100 ريال.</p>
-<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/+966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
+<p class="call-box-actions"><a class="btn btn-primary" href="tel:0547559437"><i class="fas fa-phone"></i> اتصل 0547559437</a> <a class="btn btn-whatsapp" href="https://wa.me/966547559437"><i class="fab fa-whatsapp"></i> واتساب</a></p>
 </div>
 <div class="article-faq"><h2>أسئلة شائعة</h2><div class="article-faq-item"><h3>كم يستهلك مكيف 18 ألف وحدة من الكهرباء في الشهر؟</h3><p>مكيف 18,000 وحدة بكفاءة EER 11 يسحب نحو 1.64 كيلوواط أثناء عمل الكمبروسر. مع تشغيل 12 ساعة يوميًا في الصيف يستهلك نحو 470 كيلوواط ساعة شهريًا. الرقم يتغير مع الكفاءة وساعات التشغيل.</p></div><div class="article-faq-item"><h3>كم يستهلك مكيف 24 ألف وحدة؟</h3><p>بكفاءة EER 11 يسحب نحو 2.2 كيلوواط، ومع 12 ساعة يوميًا في الصيف يستهلك نحو 630 كيلوواط ساعة شهريًا تقريبًا.</p></div><div class="article-faq-item"><h3>كم سعر الكيلوواط ساعة للسكني في السعودية؟</h3><p>18 هللة حتى 6000 كيلوواط ساعة شهريًا و30 هللة لما فوقها حتى نهاية 2026، و21 و33 هللة من 1 يناير 2027، قبل ضريبة القيمة المضافة.</p></div><div class="article-faq-item"><h3>هل مكيف الشباك يستهلك أكثر من السبليت؟</h3><p>في الغالب نعم لنفس القدرة، لأن كفاءة أغلب مكيفات الشباك أقل. أدخل EER لكل منهما في الحاسبة لتعرف الفرق.</p></div></div>
 
@@ -466,10 +462,10 @@
 </footer>
 <!-- أزرار عائمة -->
 <div class="float-buttons">
-    <a href="https://wa.me/+966547559437" class="float-btn whatsapp" data-label="واتساب" target="_blank" rel="noopener">
+    <a href="https://wa.me/966547559437" class="float-btn whatsapp" data-label="واتساب" aria-label="تواصل عبر واتساب" target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن">
+    <a href="tel:0547559437" class="float-btn phone" data-label="اتصل الآن" aria-label="اتصل الآن 0547559437">
         <i class="fas fa-phone"></i>
     </a>
 </div>
