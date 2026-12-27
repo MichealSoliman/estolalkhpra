@@ -272,7 +272,9 @@
     border: 3px solid var(--secondary-color);
 }
 
-.testimonial-author h4 {
+.testimonial-author h4,
+.testimonial-author .testimonial-name {
+    margin: 0;
     font-size: 1rem;
     font-weight: 700;
     text-align: right;
